@@ -1,0 +1,56 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  font-family: "Space Grotesk", system-ui, sans-serif;
+  color: #f5f5ff;
+  background-color: #030207;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+}
+
+body {
+  margin: 0;
+  height: 100vh;
+  overflow: hidden;
+  background: radial-gradient(circle at top, rgba(255, 0, 245, 0.2), transparent 40%),
+    radial-gradient(circle at 20% 20%, rgba(0, 240, 255, 0.15), transparent 45%),
+    #030207;
+}
+
+#root {
+  height: 100%;
+}
+
+.glassy-panel {
+  background: rgba(3, 2, 7, 0.9);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  backdrop-filter: blur(18px);
+}
+
+.rainbow-brick {
+  background: linear-gradient(120deg, #ff00f5, #00f0ff, #f2c94c, #ff00f5);
+  background-size: 300% 300%;
+  box-shadow: 0 0 60px rgba(0, 240, 255, 0.2);
+  animation: drift 6s linear infinite;
+}
+
+button:focus-visible {
+  outline: 2px solid rgba(0, 240, 255, 0.9);
+  outline-offset: 4px;
+}
+
+::-webkit-scrollbar {
+  width: 10px;
+  height: 10px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  background: linear-gradient(180deg, #ff00f5, #00f0ff);
+  border-radius: 999px;
+}
